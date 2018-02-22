@@ -2,7 +2,8 @@
 
 Loves score android app calculates really scientific loves score between two persons.
 
-Coded by Tomas Ukkonen 2018.
+Coded by Tomas Ukkonen 2018. 
+(Doesn't seem to work with all android devices. I must do more testing).
 
 **[Android APK file](https://github.com/cslr/LOVESScore/raw/master/app-release.apk)**
 
