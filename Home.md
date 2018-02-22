@@ -10,7 +10,7 @@ Coded by Tomas Ukkonen 2018.
 
 ***
 
-<img src="https://raw.githubusercontent.com/cslr/LOVESScore/master/Screenshot_2018-02-22-01-23-45.png" width="250">
+<img src="https://raw.githubusercontent.com/cslr/LOVESScore/master/Screenshot_2018-02-22-09-28-16.png" width="250">
 
 <img src="https://raw.githubusercontent.com/cslr/LOVESScore/master/Screenshot_2018-02-22-01-23-51.png" width="250">
 
